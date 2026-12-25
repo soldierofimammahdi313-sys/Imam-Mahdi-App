@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.ImamMahdi" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/midnight_emerald</item>
+    </style>
+    <color name="midnight_emerald">#020D08</color>
+</resources>

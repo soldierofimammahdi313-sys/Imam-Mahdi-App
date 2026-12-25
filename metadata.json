@@ -1,0 +1,6 @@
+{
+  "name": "Imam Mahdi Civilizition",
+  "description": "The world's premier Islamic digital civilization platform uniting knowledge, library, media, 3D atlas, and research.",
+  "permissions": [],
+  "capabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
